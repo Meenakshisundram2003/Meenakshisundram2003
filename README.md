@@ -9,7 +9,7 @@ Welcome to my GitHub profile! I'm a Ph.D. researcher in Mechanical Engineering a
 
 - 👯 I’m looking to collaborate on robot learning, Sim2Real, and VLA projects
 
-- 📫 How to reach me: [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sundhar422003@gmail.com) [![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:sundhar2003@outlook.in)
+- 📫 How to reach me: [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://meenakshisundram2003.github.io) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sundhar422003@gmail.com) 
 
 - ⚡ Interesting fact: I taught a Stretch 3 robot to play a 3-card deception game using two cooperating RL agents and a custom card detector!
 
@@ -44,8 +44,7 @@ Welcome to my GitHub profile! I'm a Ph.D. researcher in Mechanical Engineering a
 
 ## 🔗 Connect With Me
 
-Feel free to explore my repositories and connect with me via [LinkedIn](https://linkedin.com/in/meenakshisundramg) if you’d like to collaborate or just chat about robot learning and robotics!
-
+Feel free to explore my repositories, check out my [portfolio](https://meenakshisundram2003.github.io), and connect with me via [LinkedIn](https://linkedin.com/in/meenakshisundramg) if you'd like to collaborate or just chat about robot learning and robotics!
 
 
 <!---
