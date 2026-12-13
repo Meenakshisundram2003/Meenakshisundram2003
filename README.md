@@ -44,7 +44,7 @@ Welcome to my GitHub profile! I'm a Ph.D. researcher in Mechanical Engineering a
 
 ## 🔗 Connect With Me
 
-Feel free to explore my repositories, check out my [portfolio](https://meenakshisundram2003.github.io), and connect with me via [LinkedIn](https://linkedin.com/in/meenakshisundramg) if you'd like to collaborate or just chat about robot learning and robotics!
+Feel free to explore my repositories, check out my [Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)(https://meenakshisundram2003.github.io/Meenakshisundram.github.io/), and connect with me via [LinkedIn](https://linkedin.com/in/meenakshisundramg) if you'd like to collaborate or just chat about robot learning and robotics!
 
 
 <!---
