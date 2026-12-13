@@ -9,7 +9,7 @@ Welcome to my GitHub profile! I'm a Ph.D. researcher in Mechanical Engineering a
 
 - 👯 I’m looking to collaborate on robot learning, Sim2Real, and VLA projects
 
-- 📫 How to reach me: [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)]([https://meenakshisundram2003.github.io/Meenakshisundram.github.io/]) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sundhar422003@gmail.com) 
+- 📫 How to reach me: [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://meenakshisundram2003.github.io/Meenakshisundram.github.io/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sundhar422003@gmail.com)
 
 - ⚡ Interesting fact: I taught a Stretch 3 robot to play a 3-card deception game using two cooperating RL agents and a custom card detector!
 
